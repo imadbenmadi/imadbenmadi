@@ -2,16 +2,19 @@
 
 Application Developer at **Diamond Diagnostics** in Budapest and Data Science MSc student at **ELTE** (graduating June 2027).
 
-At work I build the internal tools that keep the business running: ERP features, reports, dashboards, automations and production database work for manufacturing, purchasing, inventory and finance teams. Outside work I'm interested in distributed systems, streaming data pipelines and machine learning, and I have a C/C++ background from my Computer Science degree.
+At work I build the internal tools that keep the business running: ERP features, reports, integrations and production MongoDB work for manufacturing, purchasing, inventory and finance teams. I'm moving toward backend and data engineering (system design, distributed systems, streaming pipelines), and I have a C/C++ background from my Computer Science degree.
 
-📫 [benmadi.imed@gmail.com](mailto:benmadi.imed@gmail.com) · [LinkedIn](https://www.linkedin.com/in/imed-eddine-b-4b5a72236/) · [Portfolio](https://imadbenmadi.vercel.app/)
+I like learning whatever a problem calls for. Most of my projects started with a tool I hadn't used before.
+
+📫 [benmadi.imed@gmail.com](mailto:benmadi.imed@gmail.com) · [LinkedIn](https://www.linkedin.com/in/imed-eddine-b-4b5a72236/) · [Portfolio](https://imadbenmadi.vercel.app/) ([mirror](https://imadbenmadi.github.io)) · [CV (PDF)](https://github.com/imadbenmadi/CV/releases/latest/download/Imed_Benmadi_CV.pdf)
 
 ---
 
 ## What I've worked on
 
-- **Diamond Diagnostics** (2026 – now): internal ERP in Angular, Node.js/TypeScript and MongoDB. Recently built an AI-assisted OCR feature that splits large scanned-PDF batches into separate documents and files each one to the right record automatically.
+- **Diamond Diagnostics** (2026 – now): internal ERP in Angular, Node.js/TypeScript and MongoDB. Built an AI-assisted OCR feature that splits large scanned-PDF batches into separate documents and files each one to the right record, a shipping-carrier integration, and production MongoDB migrations.
 - **Disol** (2023 – 2024): co-founded a small web agency while studying. We delivered two production platforms, [Skate](https://skate.dz/) and [healthpathGlobal](https://healthpathglobal.com), each with an internal ERP and a trilingual client site. Both are still in use.
+- **Tech Mahindra** (2025 – 2026): evaluated AI assistant responses for Google Gemini projects to produce training and evaluation data.
 - **ENAGEO** (2022): internship where I built a system for operational reports and truck movement tracking.
 
 ## Projects
@@ -20,7 +23,7 @@ At work I build the internal tools that keep the business running: ERP features,
 |---|---|---|
 | **PCNME** (MSc thesis, in progress) | Task offloading for vehicles across IoT, fog and cloud: an NSGA-II optimiser pre-trains a DQN agent, and GPS-based prediction hands tasks off before a vehicle loses coverage | Python |
 | [**FLEAD**](https://www.linkedin.com/posts/imed-eddine-b-4b5a72236_good-morning-yall-wanted-to-share-a-activity-7413790519727652864-i-ak) | Federated learning for IoT anomaly detection: Kafka ingestion, per-device training in Flink, FedAvg aggregation in Spark | Kafka, Flink, Spark, PyTorch |
-| [**AlgBlogs**](https://github.com/imadbenmadi/AlgBlogs) | Blog platform with its full infrastructure as code and keyless CI/CD to AWS | Next.js, MongoDB, Terraform, AWS |
+| **AlgBlogs** | Blog platform with its full infrastructure as code (EC2, ECR, S3, CloudWatch) and keyless OIDC CI/CD to AWS | Next.js, Terraform, AWS |
 | [**Where's Waldo?**](https://github.com/imadbenmadi/Object-Detection-Project-Where-s-Waldo) | Synthetic dataset of 6,200 images; custom ResNet18+FPN detector compared against YOLOv8n | PyTorch, YOLOv8 |
 | [**Image Captioning**](https://github.com/imadbenmadi/Image_Caption) | Encoder–attention–decoder captioning model on Flickr8k | PyTorch |
 
